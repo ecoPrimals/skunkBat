@@ -10,7 +10,7 @@ workspace = true
 
 [dependencies]
 skunky-ingest = { path = "../skunky-ingest" }
-cellmembrane-types = { path = "../../../../gardens/cellMembrane/crates/cellmembrane-types" }
+cellmembrane-types = { path = "../../../../protoKarya/cellMembrane/crates/cellmembrane-types" }
 bingocube-core = { path = "../../../bingoCube/crates/core" }
 tokio = { workspace = true }
 serde = { workspace = true }
